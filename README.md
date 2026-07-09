@@ -9,6 +9,8 @@
 [![Status](https://img.shields.io/badge/Status-Research%20%2F%20In%20Progress-yellow)](#-current-status)
 [![Type](https://img.shields.io/badge/Type-Research%20%26%20Venture%20Project-blue)](#-overview)
 [![Focus](https://img.shields.io/badge/Focus-V2V%20Networking-teal)](#-the-solution)
+[![Java](https://img.shields.io/badge/Java-11%2B-orange?logo=openjdk)](https://www.oracle.com/java/)
+[![C++](https://img.shields.io/badge/C%2B%2B-Prototype-blue?logo=cplusplus)](https://isocpp.org/)
 
 </div>
 
@@ -84,7 +86,7 @@ VehiCloud/
 
 ## ⚠️ Current Status
 
-This project is in an **active research and prototyping phase**. The code in [`prototype/`](./prototype) is early-stage and exploratory — it is being iterated on based on faculty feedback and is not a finished implementation. The core validated components so far are the **problem research, customer discovery, and business model**; the technical V2V protocol is the current focus of ongoing development.
+This project is in an **active research and prototyping phase**. The code in [`prototype/`](./prototype) — written in **Java and C++** — is early-stage and exploratory, used to test core V2V communication and latency concepts. It is being iterated on based on faculty feedback and is not a finished implementation. The core validated components so far are the **problem research, customer discovery, and business model**; the technical V2V protocol is the current focus of ongoing development.
 
 ## 👥 Team
 
@@ -97,3 +99,4 @@ This project is in an **active research and prototyping phase**. The code in [`p
 ## 📄 License
 
 Educational / research project.
+
